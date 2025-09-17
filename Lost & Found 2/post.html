@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Item - Campus Lost & Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Lost & Found</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="post.html">Post Item</a>
+      <a href="search.html">Search</a>
+      <a href="review.html">Review Claims</a>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner mini-banner">
+    <div class="banner-text">
+      <h2>Post Lost or Found Item</h2>
+      <p>Fill in the form to report a lost or found item.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="form-section">
+      <h2>Item Details</h2>
+      <form>
+        <label for="type">Item Type:</label>
+        <select id="type" required>
+          <option value="lost">Lost</option>
+          <option value="found">Found</option>
+        </select>
+
+        <label for="title">Item Title:</label>
+        <input type="text" id="title" placeholder="e.g., Black Wallet" required>
+
+        <label for="description">Description:</label>
+        <textarea id="description" placeholder="Details (color, unique marks)" required></textarea>
+
+        <label for="location">Location:</label>
+        <input type="text" id="location" placeholder="Where was it lost/found?" required>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" required>
+
+        <label for="image">Upload Image:</label>
+        <input type="file" id="image" accept="image/*">
+
+        <button type="submit">Post Item</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Campus Lost & Found | Post Items</p>
+  </footer>
+</body>
+</html>
